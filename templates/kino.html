@@ -1,0 +1,19 @@
+{%extends 'base.html'%}
+{%load static%}
+
+{%block title%}kino page{%endblock title%}
+{%block content%}
+<div class='main_kino_div'>
+    
+    {%for kino in kinolar%}
+    <div class='kino_cart'>
+    <h3>{{kino.name}}</h3>
+    {%if kino.avatar%}
+    <img class='av_img' src="{{kino.avatar.url}}" alt="">
+    {%else%}
+    <img class='us_img' src="{%static 'images/profile.png'%}" alt="">
+    {% endif %}
+    </div>
+    {% endfor %}
+</div>
+{%endblock content%}

@@ -1,0 +1,8 @@
+{%extends 'base.html '%}
+{%block title%}chipta page{%endblock title%}
+
+{%block content%}
+{%for chipta in chiptalar%}
+<h3>chipta narxi {{chipta.price}} so'm</h3>
+{% endfor %}
+{%endblock content%}
