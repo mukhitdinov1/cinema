@@ -1,0 +1,16 @@
+{%extends 'base.html'%}
+{% load static %}
+{%block title %}Detail page{%endblock title%}
+{%block content%}
+<div class="container py-4" style="max-width:700px">
+  <div class="card kino_card p-4">
+    <h3 class="text-warning">{{kino.name}}</h3>
+    <p>
+      <span class="badge text-bg-warning">{{kino.year}}</span>
+      <span class="badge text-bg-secondary">{{kino.price}}</span>
+    </p>
+    <p class="text-secondary">{{kino.description}}</p>
+    <a class="btn btn-outline-warning" href="{%url 'home'%}">← back to home</a>
+  </div>
+</div>
+{%endblock content%}

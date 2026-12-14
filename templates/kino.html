@@ -1,19 +1,23 @@
 {%extends 'base.html'%}
 {%load static%}
-
 {%block title%}kino page{%endblock title%}
 {%block content%}
-<div class='main_kino_div'>
-    
+<div class='container py-4'>
+<div class='row g-4 main_kino_div'>
     {%for kino in kinolar%}
-    <div class='kino_cart'>
-    <h3>{{kino.name}}</h3>
+    <div class='col-6 col-md-4 col-lg-3'>
+    <div class='card h-100 kino_card'>
     {%if kino.avatar%}
-    <img class='av_img' src="{{kino.avatar.url}}" alt="">
+    <img class='av_img card-img-top' src="{{kino.avatar.url}}" alt="">
     {%else%}
-    <img class='us_img' src="{%static 'images/profile.png'%}" alt="">
+    <img class='us_img card-img-top' src="{%static 'images/profile.png'%}" alt="">
     {% endif %}
+    <div class="card-body text-center">
+        <h5 class="card-title text-warning mb-0">{{kino.name}}</h5>
+    </div>
+    </div>
     </div>
     {% endfor %}
+</div>
 </div>
 {%endblock content%}

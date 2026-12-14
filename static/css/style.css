@@ -1,48 +1,40 @@
-
-*{
-    margin: 0;
+body {
+    background-color: #14121a;
+    font-family: Arial, sans-serif;
 }
-.av_img,.us_img{
-    width:160px;
+.base_nav {
+    background-color: #1f1b2b;
+    border-bottom: 2px solid #ffc107;
 }
-body{
-    background-color:#e7b9a5;
-
-}
-.base_a{
-    color:black;
-    font-size:22px;
-    text-decoration: none;
-    background-color: none;
+.base_a {
+    color: #fff;
+    font-size: 19px;
     font-weight: bold;
+    text-decoration: none;
 }
-.base_nav{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 200px;
-    background-color: #7c544c;
-    padding: 15px;
-    margin: 10px;
-    border-radius: 15px;
+.base_a:hover {
+    color: #ffc107;
 }
-.main_kino_div{
-    /* background-color: aqua; */
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-top: 100px;
-    gap: 200px;
-    padding: 15px;
-
+.kino_card {
+    background-color: #1f1b2b;
+    border-radius: 12px;
+    transition: transform 0.2s;
 }
-.kino_cart{
-    background-color: #7c544c;
-    border-radius: 15px;
-    padding: 15px;
-    text-align: center;
-    font-size:18px;
-font-weight: bold;
-    color: black;
-
+.kino_card:hover {
+    transform: translateY(-5px);
+}
+.av_img, .us_img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+}
+/* {{form}} ichidagi inputlar chiroyli bo'lishi uchun */
+.form_box input, .form_box select, .form_box textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 4px 0 12px;
+    border-radius: 6px;
+    border: 1px solid #555;
+    background: #14121a;
+    color: #fff;
 }

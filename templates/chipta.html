@@ -1,8 +1,13 @@
-{%extends 'base.html '%}
+{%extends 'base.html'%}
 {%block title%}chipta page{%endblock title%}
-
 {%block content%}
+<div class="container py-4" style="max-width:600px">
 {%for chipta in chiptalar%}
-<h3>chipta narxi {{chipta.price}} so'm</h3>
+<div class="card kino_card border-warning border-start border-4 mb-3">
+  <div class="card-body">
+    <h5 class="mb-0">🎟 chipta narxi <span class="text-warning">{{chipta.price}}</span> so'm</h5>
+  </div>
+</div>
 {% endfor %}
+</div>
 {%endblock content%}

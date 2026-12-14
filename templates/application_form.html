@@ -1,0 +1,14 @@
+{%extends 'base.html'%}
+{%block title%}Application form page{%endblock title%}
+{%block content %}
+<div class="container py-4" style="max-width:500px">
+  <div class="card kino_card p-4">
+    <h1 class="h3 text-warning mb-3">Application Form</h1>
+    <form method='post' class="form_box">
+        {%csrf_token%}
+        {{form}}
+        <button type='submit' class="btn btn-warning w-100 mt-3">send</button>
+    </form>
+  </div>
+</div>
+{%endblock content%}
