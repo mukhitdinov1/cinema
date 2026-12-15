@@ -1,0 +1,10 @@
+{%extends 'base.html'%}
+{%block title%}
+Applications List
+{%endblock title%}
+{%block content%}
+<h1>Applications</h1>
+{%for application in applications%}
+<p>{{application.client_name}} -> {{application.phone_number}}</p>
+{% endfor %}
+{%endblock content%}

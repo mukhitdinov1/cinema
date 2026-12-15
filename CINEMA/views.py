@@ -27,3 +27,7 @@ def application_form_view(request):
         form.save()
         form = ApplicationForm()
     return render(request,'application_form.html',{'form':form})    
+
+def applicationss_view(request):
+    applications = Application.objects.all().order_by('-time')
+    return render(request,'applications_list.html',{'applications':applications})
